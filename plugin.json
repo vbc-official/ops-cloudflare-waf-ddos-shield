@@ -1,0 +1,17 @@
+{
+  "name": "ops-cloudflare-waf-ddos-shield",
+  "displayName": "Cấu hình Cloudflare WAF, Rate Limiting và chống tấn công DDoS tầng ứng dụng",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ops-cloudflare-waf-ddos-shield",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Cấu hình Cloudflare WAF, Rate Limiting và chống tấn công DDoS tầng ứng dụng - lớp phòng thủ biên bằng Cloudflare Proxy (Orange Cloud) | AI Skill Cloud DevOps & Bảo mật",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ops-cloudflare-waf-ddos-shield cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ops-cloudflare-waf-ddos-shield"
+  ]
+}
